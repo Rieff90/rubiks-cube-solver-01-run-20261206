@@ -1,0 +1,7 @@
+This entry includes min2phase.js 0.0.4 by Shuang Chen (cs0x7f).
+Source: https://github.com/cs0x7f/min2phase.js
+Upstream file: min2phase.js; vendored unchanged as min2phase.cjs.
+SHA-256: d2290b47ccf0619ac9937d404ad2762eb0b9306d55a44b95be2f5a770a7ed550
+Upstream package offers (MIT or GPL-3.0); this entry selects MIT.
+Copyright (c) 2023 Chen Shuang. See LICENSE.
+The file protocol driver and deterministic search policy are original work.
